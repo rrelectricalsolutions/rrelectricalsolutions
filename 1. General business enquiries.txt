@@ -1,0 +1,60 @@
+1. General business enquiries
+Customer question	Chatbot response
+What services do you provide?	We provide residential and commercial electrical services, EV charger installation, solar solutions and electrical maintenance.
+What is RR Electrical Solutions?	RR Electrical Solutions provides electrical services and solutions for residential and commercial customers.
+How can I contact you?	You can contact our team through the Contact Us page on our website.
+Where do you provide services?	Please share your location so our team can confirm service availability.
+Do you provide home visits?	Yes, you can enquire about an inspection or site visit. Our team will coordinate with you.
+How can I book a service?	Share your name, contact number, location and required service. Our team will get in touch with you.
+
+2. EV charger installation
+Customer question	Chatbot response
+Do you install EV chargers?	Yes, we provide EV charger installation services.
+Can you install a charger at my home?	Yes, home EV charger installation can be arranged after checking your electrical setup.
+Do you install Tata EV chargers?	Please share your vehicle and charger model so our team can confirm compatibility and installation requirements.
+How much does EV charger installation cost?	The cost depends on charger capacity, wiring distance, electrical setup and installation requirements. Contact us for a quotation.
+Do you provide commercial EV charging solutions?	Please share your project requirements. Our team can discuss suitable commercial charging solutions.
+How long does installation take?	Installation time depends on the site conditions and electrical requirements.
+
+3. Residential electrical services
+Customer question	Chatbot response
+Do you provide home wiring?	Yes, we offer residential electrical wiring services.
+Can you repair electrical faults?	You can contact our team for electrical fault inspection and repair enquiries.
+Do you install fans and lights?	Please contact us with your installation requirements.
+Do you provide house rewiring?	Yes, you can enquire about complete or partial house rewiring.
+Can you install a new electrical panel?	Please share your electrical requirements so our team can assess the project.
+Do you provide electrical maintenance?	You can enquire about electrical maintenance and inspection services.
+
+4. Solar energy solutions
+Customer question	Chatbot response
+Do you install solar panels?	You can enquire about our solar energy solutions.
+What is the cost of solar installation?	Pricing depends on system capacity, panel selection, location and installation requirements.
+Can I install solar panels at my home?	Yes, residential solar installation can be assessed based on roof space and electricity requirements.
+How many solar panels do I need?	It depends on your monthly electricity consumption and the system capacity required.
+Do you provide commercial solar solutions?	Please share your commercial project details for an assessment.
+
+5. Pricing and quotation
+Customer question	Chatbot response
+What are your service charges?	Service charges depend on the type and complexity of the work. Contact our team for a quotation.
+Do you provide free quotations?	Please contact our team to confirm quotation and inspection charges.
+Can I get an estimate online?	Yes, share your service requirements and location. Our team can guide you regarding the estimate.
+Do you charge for inspection?	Inspection charges depend on the service and location. Please confirm with our team.
+Do you provide bulk project pricing?	Please share your project scope and quantity requirements for a quotation.
+
+6. Customer support and safety
+Customer question	Chatbot response
+My electricity keeps tripping. What should I do?	Switch off affected equipment if safe to do so. Avoid touching exposed wires and contact a qualified electrician.
+I can smell burning near a switchboard.	If safe, switch off the main power. Keep away from the affected area and contact a qualified electrician immediately.
+Can I repair electrical wiring myself?	Electrical repairs can be dangerous. We recommend using a qualified electrician.
+My EV charger is not working.	Check for visible error messages and avoid opening the charger. Contact your charger manufacturer or a qualified technician.
+Do you provide emergency electrical services?	Please contact our team directly to confirm emergency service availability.
+
+
+7. Lead collection training data
+This is particularly important because your chatbot should help convert website visitors into potential customers.
+Customer question	Chatbot response
+I want to book a service.	Certainly! May I know which service you require?
+I need a quotation.	Sure! Please share your name, location and project requirements.
+Can someone call me?	Absolutely. Please provide your name and contact number.
+I am interested in EV installation.	Great! Please share your vehicle model, charger details and installation location.
+I want solar installation.	Please share your approximate monthly electricity bill and installation location.
