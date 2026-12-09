@@ -324,3 +324,57 @@ ul { list-style: none; }
 .reveal-d2 { transition-delay: 0.2s; }
 .reveal-d3 { transition-delay: 0.3s; }
 .reveal-d4 { transition-delay: 0.4s; }
+
+/* POLYCAB SPECIAL SERVICE HIGHLIGHT */
+
+.polycab-card {
+  position: relative;
+  border: 1.5px solid #f69f3b;
+  background: linear-gradient(145deg, #fff 0%, #fff8ed 100%);
+  box-shadow: 0 0 12px rgba(246, 159, 59, 0.25);
+  animation: polycabGlow 2.8s ease-in-out infinite;
+}
+
+.polycab-badge {
+  position: absolute;
+  top: -12px;
+  right: 14px;
+  background: linear-gradient(135deg, #f97316, #ea580c);
+  color: #fff;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  padding: 5px 11px;
+  border-radius: 20px;
+}
+
+.polycab-card .card-icon {
+  background: #fff0dc;
+  color: #ea580c;
+  border: 1px solid #ffdfb5;
+}
+
+.polycab-card h3 {
+  color: #c45a0a;
+}
+
+.polycab-card:hover {
+  border-color: #f97316;
+  box-shadow: 0 0 20px rgba(249, 115, 22, 0.4);
+  transform: translateY(-7px);
+}
+
+@keyframes polycabGlow {
+  0%, 100% {
+    box-shadow: 0 0 8px rgba(246, 159, 59, 0.15);
+  }
+  50% {
+    box-shadow: 0 0 18px rgba(246, 159, 59, 0.35);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .polycab-card {
+    animation: none;
+  }
+}
